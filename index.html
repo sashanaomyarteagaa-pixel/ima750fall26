@@ -28,7 +28,7 @@
         .header-card {
             background-color: #111111; 
             color: #ffffff;
-            padding: 30px 20px;
+            padding: 32px 20px;
             border-radius: 8px;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
         }
@@ -36,15 +36,17 @@
         .header-card h1 {
             color: #ffffff;
             margin: 0;
-            letter-spacing: 0.5px;
+            font-weight: normal;
+            font-size: 2.1rem;
+            letter-spacing: 0.8px;
         }
 
         .header-card h2 {
-            color: #e0e0e0;
+            color: #d4d4d4;
             margin: 10px 0 0 0;
             font-weight: normal;
-            font-size: 1.15rem;
-            letter-spacing: 1.5px;
+            font-size: 1.05rem;
+            letter-spacing: 1.8px;
         }
 
         .buttons {        
@@ -56,26 +58,29 @@
         }
 
         .button {
+            font-family: Georgia, serif;
             background-color: #111111;
-            border: 2px solid #111111;           
+            border: none;           
             border-radius: 8px;      
             color: #ffffff;
             padding: 14px 28px;
             text-align: center;
             text-decoration: none;
             display: inline-block;
-            font-size: 17px;
+            font-size: 16px;
+            letter-spacing: 0.6px;
             cursor: pointer;
-            transition: all 0.25s ease; 
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            transition: background-color 0.25s ease, transform 0.2s ease; 
         }
 
         .button:hover {
-            background-color: #ffffff;
-            color: #111111;
+            background-color: #383838;
+            color: #ffffff;
             transform: translateY(-2px);
         }
 
-        /* Three Headshot Gallery */
+        /* Three Headshot Gallery - Borderless */
         .headshot-gallery {
             display: flex;
             justify-content: center;
@@ -90,8 +95,8 @@
             height: 400px;
             border-radius: 8px;
             overflow: hidden;
-            border: 2px solid #111111;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+            border: none;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
             background-color: #111111;
         }
 
@@ -101,8 +106,6 @@
             object-fit: cover;
             display: block;
             transition: transform 0.4s ease;
-            /* Uncomment the line below if you want color photos to appear black & white: */
-            /* filter: grayscale(100%); */
         }
 
         .headshot-frame:hover img {
