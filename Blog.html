@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +10,7 @@
             font-family: 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
             color: #333;
-            max-width: 1000px; /* Widened slightly to fit the right-side photo */
+            max-width: 1000px;
             margin: 40px auto;
             padding: 0 20px;
             background-color: #fafafa;
@@ -38,17 +39,17 @@
             margin-bottom: 10px;
         }
 
-        /* Two-column layout: posts on the left, picture on the right */
+        /* Two-column layout: posts on the left, picture closer on the right */
         .content-layout {
             display: flex;
-            justify-content: space-between;
+            justify-content: flex-start;
             align-items: flex-start;
-            gap: 40px;
+            gap: 30px; /* Controls how close the picture is to the links */
             margin-top: 30px;
         }
 
         .posts-column {
-            flex: 1;
+            min-width: 240px; /* Keeps the links compact so the photo sits close */
         }
 
         .post {
@@ -60,8 +61,8 @@
         }
 
         .image-column {
-            width: 340px; /* Width of the space for your picture */
-            flex-shrink: 0;
+            width: 440px; /* Increased picture size */
+            max-width: 100%;
         }
 
         .image-column img {
@@ -78,7 +79,7 @@
             }
             .image-column {
                 width: 100%;
-                max-width: 400px;
+                max-width: 440px;
             }
         }
     </style>        
@@ -128,7 +129,7 @@
             </div>
         </div>
 
-        <!-- Right Side: Room for Your Picture -->
+        <!-- Right Side: Larger Picture Closer to Links -->
         <aside class="image-column">
             <img src="IMG_2286.jpg" alt="Blog Feature Image">
         </aside>
