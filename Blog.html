@@ -1,25 +1,15 @@
-<div class="buttons">   
-      <a href="index.html" class="back-link">← Back to home</a>
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Reading Blogs</title>
+    <title>Reading Blogs</title>
     <style>
-          body {
-            font-family: 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            color: #ca5cdd;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-            background-color: #fafafa;
-        }
-     
-  body {
+        body {
             font-family: 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
             color: #333;
-            max-width: 800px;
+            max-width: 1000px; /* Widened slightly to fit the right-side photo */
             margin: 40px auto;
             padding: 0 20px;
             background-color: #fafafa;
@@ -31,6 +21,9 @@
             font-size: 0.9rem;
             transition: color 0.2s;
         }
+
+        .back-link:hover {
+            color: #000;
         }
 
         header {
@@ -45,78 +38,102 @@
             margin-bottom: 10px;
         }
 
-        .statement-text {
-            font-size: 1.1rem;
+        /* Two-column layout: posts on the left, picture on the right */
+        .content-layout {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 40px;
             margin-top: 30px;
-            color: #444;
-            text-align: justify;
         }
 
-        
-        .page-container {
-            position: relative; 
-            min-height: 80vh; 
-            padding-bottom: 170px;
+        .posts-column {
+            flex: 1;
         }
 
+        .post {
+            margin-bottom: 24px;
+        }
+
+        .post p {
+            margin: 0 0 4px 0;
+        }
+
+        .image-column {
+            width: 340px; /* Width of the space for your picture */
+            flex-shrink: 0;
+        }
+
+        .image-column img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 6px;
+        }
+
+        /* Stacks neatly on mobile screens */
+        @media (max-width: 768px) {
+            .content-layout {
+                flex-direction: column;
+            }
+            .image-column {
+                width: 100%;
+                max-width: 400px;
+            }
+        }
     </style>        
 </head>
 <body>
 
-        <header>
-            <h1>Hear What I Have to Say</h1>
-        </header>
-    <div class="post">
-        <p>
-            September 14, 2026
-        </p>
-        <a href="Reading 1.html"class="back-link">
-        Click Here To: Reading 1
-        </a>
+    <div class="buttons">   
+        <a href="index.html" class="back-link">← Back to home</a>
     </div>
+
+    <header>
+        <h1>Hear What I Have to Say</h1>
+    </header>
+
+    <main class="content-layout">
+        
+        <!-- Left Side: Your Blog Posts -->
+        <div class="posts-column">
+            <div class="post">
+                <p>September 14, 2026</p>
+                <a href="Reading 1.html" class="back-link">Click Here To: Reading 1</a>
+            </div>
+
+            <div class="post">
+                <p>September 28, 2026</p>
+                <a href="Reading 2.html" class="back-link">Click Here To: Reading 2</a>
+            </div>
+
+            <div class="post">
+                <p>October 5, 2026</p>
+                <a href="reading3.html" class="back-link">Click Here To: Reading 3</a>
+            </div>
+
+            <div class="post">
+                <p>October 19, 2026</p>
+                <a href="reading4.html" class="back-link">Click Here To: Reading 4</a>
+            </div>
+
+            <div class="post">
+                <p>November 2, 2026</p>
+                <a href="reading5.html" class="back-link">Click Here To: Reading 5</a>
+            </div>
+
+            <div class="post">
+                <p>November 16, 2026</p>
+                <a href="reading6.html" class="back-link">Click Here To: Reading 6</a>
+            </div>
+        </div>
+
+        <!-- Right Side: Room for Your Picture -->
+        <aside class="image-column">
+            <img src="your-image.jpg" alt="Blog Feature Image">
+        </aside>
+
+    </main>
+
 </body>
 </html>
-  <div class="post">
-        <p>
-            September 28, 2026
-        </p>
-        <a href="Reading 2.html"class="back-link">
-         Click Here To: Reading 2
-        </a>
-    </div>
-</body>
-</html>
- <div class="post">
-        <p>
-      October 5, 2026
-        </p>
-        <a href="reading3.html"class="back-link">
-         Click Here To: Reading 3
-        </a>
-       </body>
-</html>
- <div class="post">
-        <p>
-      October 19, 2026
-        </p>
-        <a href="reading4.html"class="back-link">
-        Click Here To: Reading 4
-        </a>
-    </div>
-        <div class="post">
-        <p>
-      November 2, 2026
-        </p>
-        <a href="reading5.html"class="back-link">
-        Click Here To: Reading 5
-        </a>
-    </div>
- </div>
-        <div class="post">
-        <p>
-      November 16, 2026
-        </p>
-        <a href="reading6.html"class="back-link">
-        Click Here To: Reading 6
-        </a>
-    </div>
