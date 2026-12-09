@@ -15,42 +15,40 @@
             font-family: Georgia, serif;
             font-size: 17px;
             text-align: center;
-            background-color: #fafafa;
+            background-color: #f4f3ef;
             color: #111111;
         }
 
         .main-content-layer {
             max-width: 1100px;
             margin: 0 auto;
-            padding: 40px 20px; 
+            padding: 50px 20px; 
         }
 
         .header-card {
-            background-color: #111111; 
-            color: #ffffff;
-            padding: 32px 20px;
-            border-radius: 8px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            background-color: transparent; 
+            color: #111111;
+            padding: 10px 20px 20px 20px;
         }
 
         .header-card h1 {
-            color: #ffffff;
+            color: #111111;
             margin: 0;
             font-weight: normal;
-            font-size: 2.1rem;
+            font-size: 2.5rem;
             letter-spacing: 0.8px;
         }
 
         .header-card h2 {
-            color: #d4d4d4;
-            margin: 10px 0 0 0;
+            color: #333333;
+            margin: 12px 0 0 0;
             font-weight: normal;
-            font-size: 1.05rem;
-            letter-spacing: 1.8px;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
         }
 
         .buttons {        
-            margin-top: 30px;
+            margin-top: 25px;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
@@ -59,24 +57,23 @@
 
         .button {
             font-family: Georgia, serif;
-            background-color: #111111;
+            background-color: #e8e6e1;
             border: none;           
             border-radius: 8px;      
-            color: #ffffff;
-            padding: 14px 28px;
+            color: #111111;
+            padding: 13px 26px;
             text-align: center;
             text-decoration: none;
             display: inline-block;
             font-size: 16px;
             letter-spacing: 0.6px;
             cursor: pointer;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
             transition: background-color 0.25s ease, transform 0.2s ease; 
         }
 
         .button:hover {
-            background-color: #383838;
-            color: #ffffff;
+            background-color: #d6d3cb;
+            color: #000000;
             transform: translateY(-2px);
         }
 
@@ -96,8 +93,8 @@
             border-radius: 8px;
             overflow: hidden;
             border: none;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
-            background-color: #111111;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+            background-color: #e8e6e1;
         }
 
         .headshot-frame img {
@@ -114,6 +111,9 @@
 
         /* Mobile Adjustments */
         @media (max-width: 768px) {
+            .header-card h1 {
+                font-size: 2rem;
+            }
             .headshot-frame {
                 width: 90%;
                 max-width: 340px;
@@ -141,13 +141,13 @@
 
         <section class="headshot-gallery">
             <div class="headshot-frame">
-                <img src="H1.jpg" alt="Sasha Naomy Arteaga Portrait 1">
+                <img src="headshot1.jpg" alt="Sasha Naomy Arteaga Portrait 1">
             </div>
             <div class="headshot-frame">
-                <img src="IMG_2289.jpg" alt="Sasha Naomy Arteaga Portrait 2">
+                <img src="headshot2.jpg" alt="Sasha Naomy Arteaga Portrait 2">
             </div>
             <div class="headshot-frame">
-                <img src="H3.jpg" alt="Sasha Naomy Arteaga Portrait 3">
+                <img src="headshot3.jpg" alt="Sasha Naomy Arteaga Portrait 3">
             </div>
         </section>
 
