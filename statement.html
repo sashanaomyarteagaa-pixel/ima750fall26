@@ -1,6 +1,4 @@
 <!DOCTYPE html>
-<div class="buttons">   
-      <a href="index.html">← Back to home</a>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -47,35 +45,29 @@
             text-align: justify;
         }
 
-        
-        .page-container {
-            position: relative; 
-            min-height: 80vh; 
-            padding-bottom: 170px;
+        .bottom-headshot {
+            display: block;
+            width: 220px;          /* Rectangle width */
+            height: 280px;         /* Rectangle height */
+            object-fit: cover;     /* Keeps photo proportions without stretching */
+            border-radius: 0px;    /* Sharp rectangle corners (use 8px for soft corners) */
+            margin: 40px auto 0;   /* Adds space below statement and centers it */
         }
-
-       .bottom-headshot {
-    position: absolute; 
-    bottom: -30px; 
-    left: 50%;
-    transform: translateX(-50%); 
-    width: 150px; 
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-}
-        
     </style>        
 </head>
 <body>
-        
-        <header>
-            <h1>Artist Statement</h1>
-        </header>
 
-        <main>
-            <section class="statement-text">
-                <p>My name is Sasha Naomy Arteaga, a first-generation Indigenous, queer Ecuadorian
+    <div class="buttons">   
+        <a href="index.html" class="back-link">← Back to home</a>
+    </div>
+        
+    <header>
+        <h1>Artist Statement</h1>
+    </header>
+
+    <main>
+        <section class="statement-text">
+            <p>My name is Sasha Naomy Arteaga, a first-generation Indigenous, queer Ecuadorian
 storyteller whose work centers the resilience, intimacy, and complexity of BIPOC
 communities like the ones that shaped my upbringing in both Ecuador & East Harlem.
 As a skill developer & artist, my mediums include screenwriting, Directing, Production
@@ -88,13 +80,10 @@ designer and educator through an accelerated teaching residency while pursuing a
 accelerated Master’s degree in Childhood Education, which I will complete in June 2026. My
 experiences as a first-generation student continue to influence my creative voice deeply
 and commitment to community-driven storytelling.</p>
-            </section>
-    
-        
-        </main>
+        </section>
 
         <img src="IMG_2289.jpg" alt="Artist Headshot" class="bottom-headshot">
-    </div> 
+    </main>
 
 </body>
 </html>
