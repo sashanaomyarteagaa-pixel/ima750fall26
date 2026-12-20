@@ -83,6 +83,39 @@
       line-height: 1;
       cursor: pointer;
     }
+       }
+
+        .button {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #111;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .button:hover {
+            background-color: #444;
+        }
+
+        .button.secondary {
+            background-color: #e4e4e4;
+            color: #222;
+        }
+
+        .button.secondary:hover {
+            background-color: #d4d4d4;
+        }
+
+        header {
+            margin-top: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
 
     @keyframes zoomIn {
       from { transform: scale(0.92); opacity: 0; }
