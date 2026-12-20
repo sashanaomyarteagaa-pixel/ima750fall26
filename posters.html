@@ -11,7 +11,33 @@
       background: #111;
       color: #f5f5f5;
       font-family: "Helvetica Neue", Arial, sans-serif;
-      padding: 48px 24px;
+      padding: 36px 24px 48px;
+    }
+
+    /* Top navigation bar */
+    .top-nav {
+      max-width: 1200px;
+      margin: 0 auto 32px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #1e1e1e;
+      color: #f5f5f5;
+      text-decoration: none;
+      font-size: 0.9rem;
+      border: 1px solid #333;
+      border-radius: 6px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      background: #2c2c2c;
+      border-color: #555;
     }
 
     /* 4-poster responsive grid */
@@ -34,7 +60,7 @@
 
     .poster-card img {
       width: 100%;
-      aspect-ratio: 2 / 3; /* Standard movie/art poster ratio */
+      aspect-ratio: 2 / 3;
       object-fit: cover;
       display: block;
       border-radius: 6px;
@@ -83,39 +109,6 @@
       line-height: 1;
       cursor: pointer;
     }
-       }
-
-        .button {
-            display: inline-block;
-            text-decoration: none;
-            background-color: #111;
-            color: #fff;
-            padding: 10px 20px;
-            border-radius: 6px;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: background-color 0.2s ease, transform 0.1s ease;
-        }
-
-        .button:hover {
-            background-color: #444;
-        }
-
-        .button.secondary {
-            background-color: #e4e4e4;
-            color: #222;
-        }
-
-        .button.secondary:hover {
-            background-color: #d4d4d4;
-        }
-
-        header {
-            margin-top: 20px;
-            border-bottom: 1px solid #eee;
-            padding-bottom: 20px;
-        }
-
 
     @keyframes zoomIn {
       from { transform: scale(0.92); opacity: 0; }
@@ -133,25 +126,32 @@
 </head>
 <body>
 
+  <!-- Navigation Buttons -->
+  <nav class="top-nav">
+    <a href="index.html" class="nav-btn">← Back to Home</a>
+    <a href="Projects.html" class="nav-btn">← Back to Projects</a>
+  </nav>
+
+  <!-- 4-Poster Grid -->
   <section class="poster-grid">
     <figure class="poster-card">
-      <img src="lacking.jpeg" alt="Lacking" />
-      <figcaption>Poster One</figcaption>
+      <img src=".lacking.jpeg" alt="Poster 1 Title" />
+      <figcaption>Lacking</figcaption>
     </figure>
 
     <figure class="poster-card">
-      <img src="inspect.jpeg" alt="Inspections" />
-      <figcaption>Poster Two</figcaption>
+      <img src="inspect.jpeg" alt="Poster 2 Title" />
+      <figcaption>Inspections</figcaption>
     </figure>
 
     <figure class="poster-card">
-      <img src="inject.jpeg" alt="Injections" />
-      <figcaption>Poster Three</figcaption>
+      <img src="inject.jpeg" alt="Poster 3 Title" />
+      <figcaption>Injections</figcaption>
     </figure>
 
     <figure class="poster-card">
-      <img src="mywalls.jpeg" alt="My Walls" />
-      <figcaption>Poster Four</figcaption>
+      <img src="mywalls.jpeg" alt="Poster 4 Title" />
+      <figcaption>My Walls</figcaption>
     </figure>
   </section>
 
