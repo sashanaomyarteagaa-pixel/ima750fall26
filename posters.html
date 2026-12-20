@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead In Our Bodies- Posters</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #111;
+      color: #f5f5f5;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      padding: 48px 24px;
+    }
+
+    /* 4-poster responsive grid */
+    .poster-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .poster-card {
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .poster-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .poster-card img {
+      width: 100%;
+      aspect-ratio: 2 / 3; /* Standard movie/art poster ratio */
+      object-fit: cover;
+      display: block;
+      border-radius: 6px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .poster-card figcaption {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #bbb;
+      text-align: center;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 6px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.8);
+      animation: zoomIn 0.2s ease;
+    }
+
+    .close-btn {
+      position: fixed;
+      top: 20px;
+      right: 28px;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 2.5rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.92); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* Stack into 2 columns on tablets, 1 on phones */
+    @media (max-width: 900px) {
+      .poster-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 500px) {
+      .poster-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="poster-grid">
+    <figure class="poster-card">
+      <img src="lacking.jpeg" alt="Lacking" />
+      <figcaption>Poster One</figcaption>
+    </figure>
+
+    <figure class="poster-card">
+      <img src="inspect.jpeg" alt="Inspections" />
+      <figcaption>Poster Two</figcaption>
+    </figure>
+
+    <figure class="poster-card">
+      <img src="inject.jpeg" alt="Injections" />
+      <figcaption>Poster Three</figcaption>
+    </figure>
+
+    <figure class="poster-card">
+      <img src="mywalls.jpeg" alt="My Walls" />
+      <figcaption>Poster Four</figcaption>
+    </figure>
+  </section>
+
+  <!-- Full-screen modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-btn" id="closeBtn" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Expanded poster" />
+  </div>
+
+  <script>
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const closeBtn = document.getElementById("closeBtn");
+
+    document.querySelectorAll(".poster-card img").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+
+    closeBtn.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
