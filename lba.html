@@ -1,17 +1,9 @@
 <!DOCTYPE html>
-<div class="buttons">   
-      <a href="index.html" class="back-link">← Back to home</a>
-      <div class="post">
-        <a href="Projects.html" class="back-link">← Back to Projects</a>
-    </div>
-         <a href="visual.html" class="back-link"> Click to Visual Essay </a>
-    </div>
-
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lead In Our Bodies- Info</title>
+    <title>Lead In Our Bodies- Information</title>
     <style>
         body {
             font-family: 'Helvetica Neue', Arial, sans-serif;
@@ -23,7 +15,30 @@
             background-color: #fafafa;
         }
 
+    
+        .buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
 
+     
+        .buttons a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #111;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        .buttons a:hover {
+            background-color: #444;
+        }
 
         header {
             margin-top: 40px;
@@ -44,7 +59,6 @@
             text-align: justify;
         }
 
-        
         .page-container {
             position: relative; 
             min-height: 80vh; 
@@ -60,24 +74,21 @@
             height: 150px;
             object-fit: cover;
             border-radius: 50%; 
-
         }
-              .buttons {
-            margin-bottom: 25px;
-        }   
-
-        .back-link {
-            text-decoration: none;
-            background-color: white;  
-            padding: 8px 16px;  
-            border-radius: 2px;
-            display: inline-block;  
-            color: #666;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: background-color 0.2s, color 0.2s; 
-        }
-        }
+    </style>        
+</head>
+<body>
+    <div class="buttons">   
+        <a href="index.html">Back to home</a>
+        <div class="post">
+            <a href="Projects.html">Back to Projects</a>
+        </div>
+        <a href="visual.html">Go to Visual Essay</a>
+    </div>
+        </div>
+        <a href="posters.html">Go to Posters</a>
+    </div>
+      
           
     </style>        
 </head>
