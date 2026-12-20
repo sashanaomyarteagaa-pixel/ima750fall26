@@ -1,8 +1,5 @@
 <!DOCTYPE html>
- <div class="buttons">   
-      <a href="index.html">← Back to home</a>
-    <div class="buttons">   
-      <a href="https://drive.google.com/file/d/1SuN4I1oOundxDfdEX5nXzPKAqn6zYZ8I/view?usp=sharing">Go To Film</a>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,19 +15,39 @@
             background-color: #fafafa;
         }
 
-        .back-link {
-            text-decoration: none;
-            color: #666;
-            font-size: 0.9rem;
-            transition: color 0.2s;
+        .buttons {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
         }
 
-        .back-link:hover {
-            color: #000;
+        .button {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #111;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .button:hover {
+            background-color: #444;
+        }
+
+        .button.secondary {
+            background-color: #e4e4e4;
+            color: #222;
+        }
+
+        .button.secondary:hover {
+            background-color: #d4d4d4;
         }
 
         header {
-            margin-top: 40px;
+            margin-top: 20px;
             border-bottom: 1px solid #eee;
             padding-bottom: 20px;
         }
@@ -48,25 +65,28 @@
             text-align: justify;
         }
 
-        
         .page-container {
             position: relative; 
             min-height: 80vh; 
             padding-bottom: 170px;
         }
+    </style>
+</head>
+<body>
 
-    </style> 
+    <div class="buttons">   
+        <a href="index.html" class="button secondary">← Back to home</a>
+        <a href="https://drive.google.com/file/d/1SuN4I1oOundxDfdEX5nXzPKAqn6zYZ8I/view?usp=sharing" class="button" target="_blank">Go To Film</a>
+    </div>
 
-<h1>Trying (2023) </h1>
-  <p> “Trying” is a silent short film that explores pregnancy, miscarriage, and grief within a lesbian relationship. By removing
-dialogue, the film centers the raw emotional experiences of a queer woman navigating the vulnerability and intensity of
-trying to conceive. It captures cycles of hope, disappointment, and loss, while highlighting the resilience required to keep
-pursuing the dream of building a family with the person she loves the most. The film moves towards a moment of success
-and joy, offering a powerful reminder that perseverance through grief can lead to happiness and new beginnings. This
-project was one of the first where I intentionally began incorporating queerness into both visual storytelling and emotional
-narrative. Initially, I had not written the character as a queer woman, but during the shoot I realized something was
-missing. Improvising on set, I added a last-minute scene that not only reflected my identity as a writer and director, but
-also made the story more authentic and relatable to women in lesbian relationships trying to convince.r</p>
-<p> Roles: Director,
-Writer, Cinematographer,Production Designer</p>
-  
+    <header>
+        <h1>Trying (2023)</h1>
+    </header>
+
+    <div class="statement-text">
+        <p>“Trying” is a silent short film that explores pregnancy, miscarriage, and grief within a lesbian relationship. By removing dialogue, the film centers the raw emotional experiences of a queer woman navigating the vulnerability and intensity of trying to conceive. It captures cycles of hope, disappointment, and loss, while highlighting the resilience required to keep pursuing the dream of building a family with the person she loves the most. The film moves towards a moment of success and joy, offering a powerful reminder that perseverance through grief can lead to happiness and new beginnings. This project was one of the first where I intentionally began incorporating queerness into both visual storytelling and emotional narrative. Initially, I had not written the character as a queer woman, but during the shoot I realized something was missing. Improvising on set, I added a last-minute scene that not only reflected my identity as a writer and director, but also made the story more authentic and relatable to women in lesbian relationships trying to conceive.</p>
+        <p><strong>Roles:</strong> Director, Writer, Cinematographer, Production Designer</p>
+    </div>
+
+</body>
+</html>
